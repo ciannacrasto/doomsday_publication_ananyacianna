@@ -1,0 +1,1 @@
+DOOMSDAY Phase 17 — persistent map and gameplay unchanged. Pond items disappear after filtering, including on return visits. Campsite supplies disappear only when Water Wise is completed and are then shown again in the bag inventory. Campfire flame no longer bounces or glows.

@@ -1,0 +1,1 @@
+PHASE 26 — Mission 01 layout revision. Removed drawn tree/crate, ground line, top mission kicker and search copy, pickup hover borders, inline restart link. Smaller scattered supplies fade out once collected; tent remains centered; supplies inventory and all other missions unchanged. Open index.html.\n

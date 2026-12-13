@@ -1,0 +1,1 @@
+Phase 27: Mission 01 completion modal removed and replaced with a glowing dossier icon. Fire animation/glow and FIRE PIT label removed. After all three missions finish, 3 seconds elapse before a confetti-to-black screen finale. Restart Game resets everything, Restart Mission resets only Soap Saver. Retains Phase 26 and other missions.
